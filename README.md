@@ -10,8 +10,8 @@ Formatting is **manual only**: nothing is rewritten when you save.
 - Node.js (for TypeScript/Vue/ESLint/Prettier language servers)
 - Rust toolchain with `rust-analyzer` (`rustup component add rust-analyzer`)
 - A Nerd Font in the terminal (icons)
-- PHP is optional: `intelephense` works without it, but Laravel LSP project indexing,
-  `phpcs`, Pint and PHPUnit need a PHP runtime (Herd/Valet/Sail/Docker are auto-detected).
+- PHP is optional: `intelephense` works without it. Laravel LSP project indexing needs a
+  PHP runtime (Herd/Valet/Sail/Docker are auto-detected); phpcs, Pint and PHPUnit are not included.
 
 ## Layout
 
