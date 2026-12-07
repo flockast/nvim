@@ -19,6 +19,8 @@ return {
         "markdown_inline",
         "php",
         "php_only",
+        "prisma",
+        "proto",
         "query",
         "regex",
         "rust",
