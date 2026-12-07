@@ -7,6 +7,7 @@ return {
           explorer = {
             hidden = true,
             ignored = true,
+            layout = { preset = "sidebar", preview = false, hidden = { "input" } },
           },
         },
       },
